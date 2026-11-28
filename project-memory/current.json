@@ -1,4 +1,13 @@
 {
+  "continuidad_director_voz_2026_11_27": {
+    "fecha": "2026-11-27",
+    "alcance": "Laboratorio local La Bestia + Dell",
+    "probado": "Bob Base oficial 1.7B, RØDECaster a Whisper/Qwen/TTS, cierre por «Adelante, Bob» y video con labios sincronizados en la Dell sin intervención. El Enter inicial sigue en la prueba.",
+    "estado_lina": "Serena. La prueba de voz y su imagen en TV quedan pendientes en este flujo.",
+    "siguiente": "Apertura por «Bob, tengo una pregunta». Al pase, cerrar la escucha de los personajes y dejar al conductor al aire. Validar con Bob, luego Lina y ambos, después preguntas del público.",
+    "doc_master": "docs/FELENCHO_MUNDIAL_DOC_MASTER.md",
+    "frase_nuevo_chat": "Smart, lee el Doc Máster de Felencho Mundial, sección «Dirección por voz y pase de turno». Retoma desde la prueba de Bob con micrófono y elimina el Enter inicial usando «Bob, tengo una pregunta». Conserva el micrófono al aire cuando diga «Adelante, Bob» y verifica que se cierre solo la escucha de los personajes."
+  },
   "project": {
     "name": "Felencho Studio OS",
     "ecosystem": "Felencho.ai / Felencho Forever / Felencho Mundial The Podcast",
@@ -350,8 +359,8 @@
   "new_chat_instruction": {
     "mandatory": true,
     "source_of_truth": "docs/FELENCHO_MUNDIAL_DOC_MASTER.md + project-memory/current.json",
-    "instruction": "Read DOC MASTER before touching code. October avatar/video status is historical. Reuse studio-listener wake words/StudioDirector. Verify rollback and hologram Sentidos first.",
-    "user_message_template": "Bob, lee https://www.felencho.ai/api/project-memory y continúa exactamente desde la fase actual. No reinicies ni rediseñes nada."
+    "instruction": "Leer primero la sección del 27 de noviembre del Doc Máster. La prueba actual abre con Enter y cierra la escucha mediante un pase hablado. El siguiente hito es quitar el Enter inicial manteniendo la mezcla al aire.",
+    "user_message_template": "Smart, lee el Doc Máster de Felencho Mundial, sección «Dirección por voz y pase de turno». Retoma desde la prueba de Bob con micrófono y elimina el Enter inicial usando «Bob, tengo una pregunta». Conserva el micrófono al aire cuando diga «Adelante, Bob» y verifica que se cierre solo la escucha de los personajes."
   },
   "vision_system": {
     "status": "architecture_defined",
